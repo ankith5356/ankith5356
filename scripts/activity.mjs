@@ -14,11 +14,14 @@ for (const [,tag,amount] of html.matchAll(/<td ([^>]*data-date="[^"]+"[^>]*)><\/
   cells.push({ date, count, level });
 }
 cells.sort((a,b) => a.date.localeCompare(b.date));
-const total = cells.reduce((sum, cell) => sum + cell.count, 0);
+const liveTotal = cells.reduce((sum, cell) => sum + cell.count, 0);
 const reported = html.match(/([\d,]+)\s+contributions?\s+in the last year/);
-if (cells.length < 365 || cells.length > 371 || total !== Number(reported?.[1].replaceAll(',','')))
+if (cells.length < 365 || cells.length > 371 || liveTotal !== Number(reported?.[1].replaceAll(',','')))
   throw Error('Calendar incomplete. Keeping the previous graphic.');
 
+// The publishing commit changes today's count. Only include completed days.
+cells.pop();
+const total = cells.reduce((sum, cell) => sum + cell.count, 0);
 let streak = 0, longest = 0;
 const startDay = new Date(cells[0].date).getUTCDay();
 const active = [];
