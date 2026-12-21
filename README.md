@@ -1,56 +1,51 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>
-⚛️ Full React Applications (Routing, Context API, API Integration)<br>
-☕ Java Backend Development with Spring Boot, Hibernate & REST APIs<br>
-📘 Java Problem Solving & OOPS Strengthening<br><br>
+<a href="https://ankith5356.github.io/ankith-portfolio/"><img src="./assets/ankith.svg" width="100%" alt="Ankith Y S — Full-stack developer based in Bengaluru, India. Java, Spring Boot, React and TypeScript." /></a>
 
-👯 I’m looking to collaborate on<br>
-💻 React Frontend Projects<br>
-☕ Spring Boot & Full Stack Applications<br><br>
+<p align="center">
+  <a href="https://ankith5356.github.io/ankith-portfolio/"><img src="./assets/portfolio.svg" height="38" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="https://bitewise-8bx4.onrender.com/"><img src="./assets/bitewise.svg" height="38" alt="BiteWise" /></a>
+  &nbsp;
+  <a href="https://ankith5356.github.io/Employee-Management-System/"><img src="./assets/employees.svg" height="38" alt="Employee dashboard" /></a>
+</p>
 
-🤝 I’m looking for help with<br>
-🚀 Advanced React Patterns & Performance Optimization<br>
-☕ Writing Clean & Optimized Java Backend Logic<br>
-🗄️ Database Design & Backend Architecture<br><br>
+## Hi, I’m Ankith 👋
 
-🌱 I’m currently learning<br>
-☕ Java (OOPS, Logic Building, Interview Problems)<br>
-🌱 Spring Boot & REST API Development<br>
-🗄️ Hibernate & Spring Data JPA<br>
-📦 Maven Project Management<br>
-⚛️ React (Hooks, Routing, Context, API Integration)<br>
-🎨 Tailwind CSS<br>
-🎬 GSAP (ScrollTrigger & UI Animations)<br><br>
+I’m an Information Science and Engineering graduate based in Bengaluru, India. I build web apps with Java, Spring Boot and React. I also like working with animation, from a price bar that makes two numbers easier to compare to a 3D sculpture you can spin.
 
-💬 Ask me about<br>
-☕ Java Basics & OOPS<br>
-🌱 Spring Boot, Hibernate & REST APIs<br>
-🗄️ JPA & MySQL Integration<br>
-⚛️ React (State, Routing, Context, API)<br>
-🎨 Clean UI Layouts<br><br>
+**I’m open to developer roles and collaborations**, especially on Java backends and interactive React apps.
 
-⚡ Fun fact<br>
-I focus on strong fundamentals and build real-world full-stack projects step by step 🚀<br><br>
+## Selected projects
 
-☕ Java | 🌱 Spring Boot | 🗄️ Hibernate | 📦 Maven | 🔗 REST APIs | 🗄️ Spring Data JPA | ⚛️ React | 🎨 Tailwind CSS | 🌐 HTML | 🎨 CSS | 🎬 GSAP | 🌍 API Integration
+### [BiteWise ↗](https://bitewise-8bx4.onrender.com/)
 
+How much would you save by cooking tonight? BiteWise compares delivery, takeaway and home cooking for the same meal. Try 24 dishes with labeled sample prices or record your own. The cooking calculator scales ingredients by serving size and checks what’s already in your pantry.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Green Sock](https://img.shields.io/badge/green%20sock-88CE02?style=for-the-badge&logo=greensock&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)  ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
-![Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ankith5356&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ankith5356&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ankith5356&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+`React` · `TypeScript` · `Node.js` · `Express` · `Supabase` · `PostgreSQL`
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### [Interactive portfolio ↗](https://ankith5356.github.io/ankith-portfolio/)
 
----
-[![](https://visitcount.itsvg.in/api?id=ankith5356&icon=0&color=0)](https://visitcount.itsvg.in)
+Drag to rotate three sculptures built from mathematical curves. I wrote a shader for the ribbed surfaces and used GSAP to coordinate the page transitions. Visitors can pause the motion, and browsers without WebGL get still renders.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+`JavaScript` · `Three.js` · `GSAP` · `ScrollTrigger` · [Source code](https://github.com/ankith5356/ankith-portfolio)
+
+### [Employee management dashboard ↗](https://ankith5356.github.io/Employee-Management-System/)
+
+Assign tasks, filter them by status and follow each team member’s progress. The demo saves changes in your browser so you can pick up where you left off.
+
+`React` · `Tailwind CSS` · `Vite` · [Source code](https://github.com/ankith5356/Employee-Management-System)
+
+## Tools I work with
+
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
+| Motion & 3D | GSAP, ScrollTrigger, Three.js |
+| Backend | Java, Spring Boot, Hibernate, Spring Data JPA, REST APIs, Node.js, Express |
+| Data | MySQL, PostgreSQL, Supabase |
+| Build & deployment | Git, GitHub Actions, Maven, Vite, Render, GitHub Pages |
+
+**Currently exploring** backend architecture, data structures and React performance.
+
+## GitHub activity
+
+<a href="https://github.com/ankith5356?tab=overview"><img src="./assets/activity.svg" width="100%" alt="My public GitHub contribution calendar, active days and longest streak for the dates shown." /></a>
