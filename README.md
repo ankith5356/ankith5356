@@ -48,6 +48,6 @@ Assign tasks, filter them by status and follow each team member’s progress. Th
 
 ## GitHub activity
 
-This snapshot covers completed days. GitHub’s live calendar below includes today.
+[Updated daily by GitHub Actions](https://github.com/ankith5356/ankith5356/actions/workflows/activity.yml) through yesterday. GitHub’s live calendar below includes today.
 
 <a href="https://github.com/ankith5356?tab=overview"><img src="./assets/activity.svg" width="100%" alt="My public GitHub contribution calendar, active days and longest streak for the dates shown." /></a>

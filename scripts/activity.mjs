@@ -19,7 +19,13 @@ const reported = html.match(/([\d,]+)\s+contributions?\s+in the last year/);
 if (cells.length < 365 || cells.length > 371 || liveTotal !== Number(reported?.[1].replaceAll(',','')))
   throw Error('Calendar incomplete. Keeping the previous graphic.');
 
-// The publishing commit changes today's count. Only include completed days.
+// Refuse duplicate or missing dates so a partial response cannot distort the streak.
+for (let i = 1; i < cells.length; i++) {
+  if (Date.parse(cells[i].date) - Date.parse(cells[i-1].date) !== 86400000)
+    throw Error('Non-contiguous contribution calendar.');
+}
+
+// Only include completed days so today's count cannot change after publishing.
 cells.pop();
 const total = cells.reduce((sum, cell) => sum + cell.count, 0);
 let streak = 0, longest = 0;
@@ -45,7 +51,7 @@ for (const x of new Set(active.map(c=>c.x))) {
 }
 path.push('H1179 V270 H21 Z');
 const snake = Array.from({length:10},(_,i) =>
-  `<rect x="-8" y="-8" width="16" height="16" rx="5" fill="${i===0?'#f6ffe6':'#c4ed80'}" opacity="${1-i*.078}">
+  `<rect x="-8" y="-8" width="16" height="16" rx="5" fill="${i===0?'#f6ffe6':'#c4ed80'}" opacity="${(1-i*.078).toFixed(3)}">
     <animateMotion dur="23s" begin="-${(2-i*.122).toFixed(3)}s" repeatCount="indefinite" path="${path.join(' ')}"/>
   </rect>`).reverse().join('\n');
 const dateLabel = date => new Date(date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
@@ -54,6 +60,7 @@ const days = active.length;
 const grid = cells.map(c=>`<rect x="${c.x-8}" y="${c.y-8}" width="16" height="16" rx="3" fill="${palette[c.level]}"/>`).join('\n');
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img">
 <title>${range} · ${total} contributions · ${days} active days · ${longest}-day longest streak</title>
+<desc>Daily public GitHub activity for ankith5356. The snake follows active days. The date range excludes the current day.</desc>
 <style>
   text{font:500 21px Arial,sans-serif;fill:#eeeee7}
   .number{font-size:35px;font-weight:700;fill:#c4ed80}
