@@ -1,0 +1,54 @@
+name: Refresh profile activity
+
+on:
+  schedule:
+    # 06:17 in Bengaluru, after the previous UTC day has closed.
+    - cron: '47 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/activity.yml'
+      - 'scripts/activity.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Generate the snake and stats from public contributions
+        run: |
+          for delay in 0 10 30; do
+            sleep "$delay"
+            if timeout 40s node scripts/activity.mjs; then
+              exit 0
+            fi
+          done
+          echo "::error::Could not validate the calendar. Keeping the previous graphic."
+          exit 1
+      - name: Publish only a changed graphic
+        run: |
+          git add -- assets/activity.svg
+          if git diff --cached --quiet -- assets/activity.svg; then
+            echo "The contribution graphic is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub contribution graphic" -- assets/activity.svg
+          git push origin HEAD:main
