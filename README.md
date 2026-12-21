@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://ankith5356.github.io/ankith-portfolio/"><img src="./assets/portfolio.svg" height="38" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://bitewise-8bx4.onrender.com/"><img src="./assets/bitewise.svg" height="38" alt="BiteWise" /></a>
+  <a href="https://bitewise-kitchen.onrender.com/"><img src="./assets/bitewise.svg" height="38" alt="BiteWise" /></a>
   &nbsp;
   <a href="https://ankith5356.github.io/Employee-Management-System/"><img src="./assets/employees.svg" height="38" alt="Employee dashboard" /></a>
 </p>
@@ -16,7 +16,7 @@ I’m an Information Science and Engineering graduate based in Bengaluru, India.
 
 ## Selected projects
 
-### [BiteWise ↗](https://bitewise-8bx4.onrender.com/)
+### [BiteWise ↗](https://bitewise-kitchen.onrender.com/)
 
 How much would you save by cooking tonight? BiteWise compares delivery, takeaway and home cooking for the same meal. Try 24 dishes with labeled sample prices or record your own. The cooking calculator scales ingredients by serving size and checks what’s already in your pantry.
 
