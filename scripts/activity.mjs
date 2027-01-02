@@ -31,7 +31,7 @@ const total = cells.reduce((sum, cell) => sum + cell.count, 0);
 let streak = 0, longest = 0;
 const startDay = new Date(cells[0].date).getUTCDay();
 const active = [];
-const palette = ['#292e25','#486139','#709747','#98c563','#c4ed80'];
+const palette = ['#182238','#1f3f94','#2f62d9','#5b8bff','#8fb4ff'];
 for (const [i,cell] of cells.entries()) {
   cell.x = 47 + 21 * Math.floor((i + startDay)/7);
   cell.y = 116 + 21 * ((i + startDay)%7);
@@ -51,7 +51,7 @@ for (const x of new Set(active.map(c=>c.x))) {
 }
 path.push('H1179 V270 H21 Z');
 const snake = Array.from({length:10},(_,i) =>
-  `<rect x="-8" y="-8" width="16" height="16" rx="5" fill="${i===0?'#f6ffe6':'#c4ed80'}" opacity="${(1-i*.078).toFixed(3)}">
+  `<rect x="-8" y="-8" width="16" height="16" rx="5" fill="${i===0?'#ffffff':'#8fb4ff'}" opacity="${(1-i*.078).toFixed(3)}">
     <animateMotion dur="23s" begin="-${(2-i*.122).toFixed(3)}s" repeatCount="indefinite" path="${path.join(' ')}"/>
   </rect>`).reverse().join('\n');
 const dateLabel = date => new Date(date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
@@ -62,12 +62,12 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" v
 <title>${range} · ${total} contributions · ${days} active days · ${longest}-day longest streak</title>
 <desc>Daily public GitHub activity for ankith5356. The snake follows active days. The date range excludes the current day.</desc>
 <style>
-  text{font:500 21px Arial,sans-serif;fill:#eeeee7}
-  .number{font-size:35px;font-weight:700;fill:#c4ed80}
-  .range{font-size:19px;fill:#c2c8bb}
+  text{font:500 21px Arial,sans-serif;fill:#f4f7ff}
+  .number{font-size:35px;font-weight:700;fill:#8fb4ff}
+  .range{font-size:19px;fill:#b4c0d8}
   @media (prefers-reduced-motion:reduce){.snake{display:none}}
 </style>
-<rect width="1200" height="292" rx="22" fill="#11120f"/>
+<rect width="1200" height="292" rx="22" fill="#05080f"/>
 <text x="38" y="65"><tspan class="number">${total}</tspan> contributions</text>
 <text x="322" y="65"><tspan class="number">${days}</tspan> active days</text>
 <text x="562" y="65"><tspan class="number">${longest}</tspan> days in longest streak</text>

@@ -1,4 +1,4 @@
-<a href="https://ankith5356.github.io/ankith-portfolio/"><img src="./assets/ankith.svg" width="100%" alt="Ankith Y S — Full-stack developer based in Bengaluru, India. Java, Spring Boot, React and TypeScript." /></a>
+<a href="https://ankith5356.github.io/ankith-portfolio/"><img src="./assets/ankith.svg" width="100%" alt="Ankith Y S, full-stack developer in Bengaluru. I build the part you see, and the part behind it." /></a>
 
 <p align="center">
   <a href="https://ankith5356.github.io/ankith-portfolio/"><img src="./assets/portfolio.svg" height="38" alt="Portfolio" /></a>
@@ -10,9 +10,9 @@
 
 ## Hi, I’m Ankith 👋
 
-I’m an Information Science and Engineering graduate based in Bengaluru, India. I build web apps with Java, Spring Boot and React. I also like working with animation, from a price bar that makes two numbers easier to compare to a 3D sculpture you can spin.
+I’m an Information Science and Engineering graduate based in Bengaluru, India. I build web apps with Java, Spring Boot and React. I also like working with animation, from a price bar that makes two numbers easier to compare to a page you can turn over to see the code behind it.
 
-**I’m open to developer roles and collaborations**, especially on Java backends and interactive React apps.
+**I’m open to developer roles and collaborations**, especially on Java backends and interactive React apps. [Get in touch](https://ankith5356.github.io/ankith-portfolio/#hello).
 
 ## Selected projects
 
@@ -24,7 +24,7 @@ How much would you save by cooking tonight? BiteWise compares delivery, takeaway
 
 ### [Interactive portfolio ↗](https://ankith5356.github.io/ankith-portfolio/)
 
-Drag to rotate three sculptures built from mathematical curves. I wrote a shader for the ribbed surfaces and used GSAP to coordinate the page transitions. Visitors can pause the motion, and browsers without WebGL get still renders.
+My story so far, told through ribbed glass. Scroll from my first web page in 2024 to BiteWise, or turn the page over to see what’s behind each part. I wrote the glass as a shader and used GSAP for the scrolling. Browsers without WebGL get the same story as a simple page.
 
 `JavaScript` · `Three.js` · `GSAP` · `ScrollTrigger` · [Source code](https://github.com/ankith5356/ankith-portfolio)
 
